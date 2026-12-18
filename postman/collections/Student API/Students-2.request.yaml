@@ -1,0 +1,5 @@
+$kind: http-request
+name: Students
+url: 127.0.0.1:8000/api/students/5
+method: DELETE
+order: 5000

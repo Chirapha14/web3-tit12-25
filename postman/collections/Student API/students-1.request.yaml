@@ -1,0 +1,16 @@
+$kind: http-request
+name: students
+url: 127.0.0.1:8000/api/students
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\":\"มะขาม หวาน\",\r
+
+    \    \"email\":\"makam@gmail.com\",\r
+
+    \    \"gender\":\"หญิง\"\r
+
+    }"
+order: 3000
